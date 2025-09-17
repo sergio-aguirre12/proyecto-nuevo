@@ -1,0 +1,51 @@
+.tarea {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+  padding: 8px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  transition: background 0.3s ease;
+
+}
+
+.tarea:hover {
+  background: #398197;
+}
+
+.tarea span {
+  transition: color 0.4s ease, text-decoration-color 0.4s ease;
+}
+
+/* Cuando está completada */
+.tarea span.completada {
+  text-decoration: line-through;
+  text-decoration-color: #6c88b9;
+  color: #9bafcc;
+}
+
+/* Botón eliminar */
+.tarea button {
+  margin-left: auto;
+  background: #2b73c5;
+  color: rgb(5, 15, 56);
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.tarea button:hover {
+  background: #ff0000;
+}
+
+.fecha-tarea {
+  font-size: 0.75rem;
+  color: #130e46;
+  margin-top: 4px;
+}
+
+

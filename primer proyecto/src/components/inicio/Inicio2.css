@@ -1,0 +1,157 @@
+
+.inicio-contenedor {
+  height: 100vh;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.inicio-box {
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  backdrop-filter: blur(10px);
+  color: white;
+  transition: transform 0.5s ease, opacity 0.5s ease;
+}
+
+/* 🎯 NUEVA ANIMACIÓN: salir volando */
+.salir-volando {
+  transform: translateY(-100vh) rotate(-10deg) scale(0.8);
+  opacity: 0;
+}
+
+/* Botón y textos (igual que antes) */
+.titulo {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.subtitulo {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  color: #e0e0e0;
+}
+
+.boton-entrar {
+  background-color: #ffffff;
+  color: #2575fc;
+  border: none;
+  padding: 12px 25px;
+  font-size: 1rem;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.boton-entrar:hover {
+  background-color: #2575fc;
+  color: white;
+  transform: scale(1.05);
+} 
+
+
+.botones-inicio {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.boton-entrar {
+  background-color: #ffffff;
+  color: #2575fc;
+  border: none;
+  padding: 12px 25px;
+  font-size: 1rem;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.boton-entrar:hover {
+  background-color: #2575fc;
+  color: white;
+  transform: scale(1.05);
+}
+
+.boton-registro {
+  background-color: #2575fc;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  font-size: 1rem;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.boton-registro:hover {
+  background-color: #1b4ed6;
+  transform: scale(1.05);
+} 
+
+
+
+
+
+
+
+
+
+
+.form-container {
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  backdrop-filter: blur(10px);
+  color: white;
+  width: 350px;
+  margin: 100px auto;
+}
+
+input[type="email"],
+input[type="password"] {
+  width: 100%;
+  padding: 12px;
+  margin: 12px 0;
+  border-radius: 30px;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+}
+
+button {
+  background-color: #ffffff;
+  color: #2575fc;
+  border: none;
+  padding: 12px 25px;
+  font-size: 1rem;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 100%;
+  margin-top: 15px;
+}
+
+button:hover {
+  background-color: #2575fc;
+  color: white;
+  transform: scale(1.05);
+}
+
+.link {
+  color: #e0e0e0;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.link:hover {
+  color: #ffffff;
+}

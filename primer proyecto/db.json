@@ -1,0 +1,60 @@
+{
+  "tareas": [
+    {
+      "id": "48b9",
+      "texto": "hola como estas ",
+      "completada": false,
+      "fecha": "miércoles, 17 de septiembre, 08:14"
+    }
+  ],
+  "usuarios": [
+    {
+      "id": "1",
+      "nombre": "",
+      "email": "",
+      "clave": ""
+    },
+    {
+      "id": "0dd6",
+      "nombre": "dfsdcsc",
+      "email": "sergio@gmail.com",
+      "clave": "12345"
+    },
+    {
+      "id": "7cf7",
+      "nombre": "fsdcsdc",
+      "email": "ewdwde@gmail.com",
+      "clave": "ewdwsdcsdc"
+    },
+    {
+      "id": "8235",
+      "nombre": "efsdcsc",
+      "email": "dscsdcdsc@gmail.com",
+      "clave": "123123123"
+    },
+    {
+      "id": "6c1b",
+      "nombre": "asdadsd",
+      "email": "asdadsa@gmail.com",
+      "clave": "123455"
+    },
+    {
+      "id": "ac71",
+      "nombre": "sergio",
+      "email": "aguirre@gmail.com",
+      "clave": "1234"
+    },
+    {
+      "id": "b7ae",
+      "nombre": "daniel ",
+      "email": "daniel22@gmail.com",
+      "clave": "1234"
+    },
+    {
+      "id": "fb23",
+      "nombre": "daniel111",
+      "email": "daniel111@gmail.com",
+      "clave": "1234"
+    }
+  ]
+}
